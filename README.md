@@ -1,7 +1,4 @@
 # neverendingstory.quest
 
-Read-only first edition: one fictional launch entry.
-
-Static latest entry: index.html. Earlier entries, when present, are read from same-origin data/entries.json.
-No submission, microphone, email, remote dock, or scheduled writer in this edition.
-When publishing a reviewed new entry, update the latest rendered entry and its data record together.
+Placeholder page with the Fennsmash game. The full site as of 2026-12-05 is saved on the branch `full-site-2026-12-05`.
+To bring it back: `git checkout full-site-2026-12-05 -- . && git commit`.
